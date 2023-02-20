@@ -1,6 +1,6 @@
 The union library provides the Ruby analog of a C union. You can define a Union with many members, but only one member can contain a value at any given time.
 
-```
+```ruby
 require 'union'
 
 Union.new('Human', :name, :age, :height)
